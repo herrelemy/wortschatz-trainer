@@ -566,7 +566,7 @@ function startRound(which, whichCount, whichMode, whichDir, poolOverride) {
   quiz.typedResult = null;
   quiz.answers = [];
   quiz.phase = 'play';
-  renderQuiz();
+  quizView();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 function currentQuestion() {
