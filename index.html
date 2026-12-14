@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f4efec">
+<title>كلمات الصفحة: اسمع واختبر نفسك | هير محمود عليمي</title>
+<meta name="description" content="66 كلمة ألمانية (der / das / die) بأداتها وجمعها ومعناها العربي. اسمع النطق، دوّر بالعربي أو بالألماني، واختبر نفسك بثلاث طرق.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231c1a19'/%3E%3Ctext x='50' y='68' font-size='52' font-family='sans-serif' font-weight='700' fill='%23f4efec' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --page:#f4efec; --card:#fff; --ink:#1c1a19; --ink2:#6b6560; --ink4:#a39c96;
+  --hair:#e4ded9; --teal:#0f766e; --soft:#f8f7f6;
+  --der:#1e40af; --das:#15803d; --die:#c62828;
+  --ok:#15803d; --okbg:#eef7f1; --bad:#c62828; --badbg:#fdf0f0;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--page);color:var(--ink);
+  font-family:"Segoe UI","Noto Kufi Arabic",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  line-height:1.55;-webkit-text-size-adjust:100%}
+.page{max-width:760px;margin:0 auto;padding:22px 16px 40px}
+.brand{display:flex;flex-direction:column;gap:2px;margin-bottom:14px}
+.brand-name{font-weight:700;font-size:16px;letter-spacing:-.01em}
+.brand-line{font-size:12px;color:var(--ink2);letter-spacing:.02em}
+.hdr h1{margin:0;font-size:26px;line-height:1.3;font-weight:700;letter-spacing:-.01em}
+.fact{margin:6px 0 0;font-size:13px;color:var(--ink2)}
+.intro{margin:10px 0 0;font-size:15px;color:var(--ink2)}
+.tabs{display:flex;gap:8px;margin:18px 0 6px;border-bottom:1px solid var(--hair)}
+.tab{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 8px;
+  margin-bottom:-1px;text-decoration:none;color:var(--ink2);font-weight:600;font-size:15px;
+  border-bottom:2px solid transparent}
+.tab[aria-current="page"]{color:var(--ink);border-bottom-color:var(--ink)}
+.group{margin-top:18px}
+.group-head{margin:0;font-size:19px;font-weight:700}
+.lead{margin:4px 0 0;font-size:13px;color:var(--ink2);font-weight:600}
+.para{margin:10px 0 0;font-size:14.5px;color:var(--ink2)}
+.field{display:block;margin:16px 0 0}
+.field-label{display:block;font-size:13px;font-weight:600;color:var(--ink2);margin-bottom:6px}
+.field input{width:100%;min-height:52px;padding:12px 14px;border:1px solid var(--hair);border-radius:12px;
+  background:#fff;color:var(--ink);font:inherit;font-size:16px}
+.field input:focus{outline:2px solid var(--ink);outline-offset:1px}
+.choice{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.choice-label{width:100%;font-size:13px;font-weight:600;color:var(--ink2);margin-bottom:2px}
+.chip{min-height:40px;padding:0 14px;border:1px solid var(--hair);border-radius:999px;background:#fff;
+  color:var(--ink2);font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
+.chip.is-on{border-color:var(--ink);background:var(--soft);color:var(--ink)}
+.chip[disabled]{opacity:.45;cursor:not-allowed}
+.count{margin:12px 0 4px;font-size:13px;color:var(--ink2)}
+.empty{margin:16px 0;font-size:14px;color:var(--ink2)}
+.sec{margin-top:18px}
+.sec-head{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:15px}
+.sec-name{font-weight:700;font-size:13px;color:#fff;padding:3px 12px;border-radius:999px}
+.sec.is-der .sec-name{background:var(--der)}
+.sec.is-das .sec-name{background:var(--das)}
+.sec.is-die .sec-name{background:var(--die)}
+.sec-count{font-size:12px;color:var(--ink2)}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.row{display:flex;align-items:stretch;border:1px solid var(--hair);border-inline-start:4px solid var(--hair);
+  border-radius:12px;background:#fff;overflow:hidden}
+.row.is-der{border-inline-start-color:var(--der)}
+.row.is-das{border-inline-start-color:var(--das)}
+.row.is-die{border-inline-start-color:var(--die)}
+.cell{flex:1 1 0;min-width:0;display:flex;align-items:center;gap:6px;padding:12px 10px;min-height:52px;
+  margin:0;background:none;border:0;font:inherit;color:var(--ink2);text-align:start;cursor:pointer;
+  -webkit-tap-highlight-color:transparent}
+.cell+.cell{border-inline-start:1px solid var(--hair)}
+.cell.is-primary{flex-grow:1.3;color:var(--ink);font-weight:600}
+.de{font-size:16px;line-height:1.3;word-break:break-word}
+.ar{font-size:15px;line-height:1.4}
+.cell.is-primary .de,.cell.is-primary .ar{font-size:17px}
+.spk{width:18px;height:18px;flex:0 0 auto;color:var(--ink4)}
+.cell.is-primary .spk{color:var(--ink2)}
+.spk.is-on{color:var(--teal);animation:pulse 900ms ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.note{margin:16px 0 0;padding:12px 14px;border:1px solid #f0d9a8;border-radius:12px;background:#fdf6e7;
+  font-size:13.5px;color:#7a5a12}
+.note b{display:block;margin-bottom:4px;font-size:14px}
+.bar{display:flex;justify-content:space-between;gap:8px;margin-top:6px;font-size:13px;color:var(--ink2)}
+.progress{height:6px;margin:8px 0 16px;border-radius:999px;background:#eceaea;overflow:hidden}
+.progress>i{display:block;height:100%;border-radius:999px;background:var(--ink);transition:width .2s ease}
+.modes{display:flex;gap:6px;margin-bottom:14px}
+.mode{flex:1 1 0;min-width:0;min-height:44px;padding:8px 4px;border:1px solid var(--hair);border-radius:999px;
+  background:#fff;color:var(--ink2);font:inherit;font-size:12.5px;font-weight:600;line-height:1.25;cursor:pointer}
+.mode.is-on{border-color:var(--ink);background:var(--soft);color:var(--ink)}
+.prompt{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 12px;margin-bottom:14px;
+  border:1px solid var(--hair);border-radius:16px;background:var(--soft)}
+.hint{font-size:13px;color:var(--ink2);text-align:center}
+.prompt-ar{font-size:24px;font-weight:600;text-align:center}
+.prompt-de{font-size:26px;font-weight:600;text-align:center}
+.bigspk{width:88px;height:88px;border:0;border-radius:50%;background:var(--ink);color:#fff;display:flex;
+  align-items:center;justify-content:center;cursor:pointer}
+.bigspk .spk{width:40px;height:40px;color:#fff}
+.ghost{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid var(--hair);
+  border-radius:999px;background:#fff;color:var(--ink);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.ghost .spk{width:16px;height:16px;color:var(--ink2)}
+.opts{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:8px}
+.opt{width:100%;min-height:56px;padding:12px 14px;border:1px solid var(--hair);border-radius:12px;background:#fff;
+  color:var(--ink);font:inherit;text-align:start;cursor:pointer}
+.opt-ar,.opt-de{font-size:16px;font-weight:600}
+.opt.is-ok{border-color:var(--ok);background:var(--okbg)}
+.opt.is-ok::after{content:' ✓';color:var(--ok);font-weight:700}
+.opt.is-bad{border-color:var(--bad);background:var(--badbg)}
+.opt.is-bad::after{content:' ✕';color:var(--bad);font-weight:700}
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.article{min-height:60px;border:1px solid var(--hair);border-radius:12px;background:#fff;color:var(--ink);
+  font:inherit;font-size:18px;font-weight:700;cursor:pointer}
+.article.is-ok{border-color:var(--ok);background:var(--okbg);color:var(--ok)}
+.article.is-bad{border-color:var(--bad);background:var(--badbg);color:var(--bad)}
+.typing{display:flex;flex-direction:column;gap:10px;margin-bottom:12px}
+.input{width:100%;min-height:56px;padding:12px 14px;border:1px solid var(--hair);border-radius:12px;background:#fff;
+  color:var(--ink);font:inherit;font-size:17px}
+.input:focus{outline:2px solid var(--ink);outline-offset:1px}
+.feedback{min-height:24px;margin:4px 0 12px;font-size:14px;line-height:1.6;color:var(--ink2)}
+.feedback.is-ok{color:var(--ok);font-weight:600}
+.feedback.is-bad{color:var(--bad);font-weight:600}
+.btn{display:block;width:100%;min-height:52px;margin-top:4px;padding:12px 18px;border:0;border-radius:12px;
+  font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.btn-primary{background:var(--ink);color:#fff}
+.btn-secondary{background:#fff;color:var(--ink);border:1px solid var(--hair)}
+.score{margin:6px 0 0;font-size:40px;font-weight:700;line-height:1.1}
+.percent{margin:0 0 16px;font-size:16px;color:var(--ink2)}
+.breakdown{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:8px}
+.breakdown li{display:flex;justify-content:space-between;gap:10px;padding:12px 14px;border:1px solid var(--hair);
+  border-radius:12px;font-size:14px}
+.sub{margin:18px 0 10px;font-size:15px;font-weight:600}
+.caption{margin:10px 0 0;font-size:12.5px;color:var(--ink2)}
+.closing{margin:22px 0 0;font-size:13px;color:var(--ink2)}
+.footer{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:18px;padding-top:14px;
+  border-top:1px solid var(--hair);font-size:13px;color:var(--ink2)}
+.footer a{color:var(--ink2);text-decoration:none}
+@media(min-width:768px){
+  .list{grid-template-columns:1fr 1fr}
+  .prompt-ar{font-size:28px}
+  .prompt-de{font-size:30px}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="brand">
+    <span class="brand-name">هير محمود عليمي</span>
+    <span class="brand-line">Herr Elemy · Deutsch</span>
+  </div>
+  <header class="hdr">
+    <h1>كلمات الصفحة: اسمع واختبر نفسك</h1>
+    <p class="fact">66 كلمة في 3 مجموعات</p>
+    <p class="intro">كل كلمة في صفحة الكلمات بأداتها وجمعها ومعناها. اسمعها، دوّر عليها بالعربي أو بالألماني، وبعدين امتحن نفسك تسميع.</p>
+  </header>
+  <nav class="tabs" aria-label="أقسام الصفحة">
+    <a class="tab" href="#/" data-tab="words">الكلمات</a>
+    <a class="tab" href="#/quiz" data-tab="quiz">اختبر نفسك</a>
+  </nav>
+  <div id="voice"></div>
+  <main id="view"></main>
+  <p class="closing">الكلمات زي ما هي في صفحة الكتاب. الأصوات من محرك النطق في الجهاز نفسه، مفيش ملفات صوت.</p>
+  <div class="footer">
+    <a href="https://herrelemy.com" dir="ltr">herrelemy.com</a>
+    <span aria-hidden="true">·</span>
+    <a href="tel:01555885737" dir="ltr">01555885737</a>
+  </div>
+</div>
+<script>
+'use strict';
+/* ===== 1. the word list from the book page ===== */
+const RAW = [
+  ['der','Absender,-','المرسل'],
+  ['der','Anruf,..e','اتصال تليفوني'],
+  ['der','Arm,e','ذراع'],
+  ['der','Arzt,..e','طبيب'],
+  ['der','Bauch,..e','بطن'],
+  ['der','Bruder,..','أخ'],
+  ['der','Doktor,en','طبيب'],
+  ['der','Empfänger,-','المرسل إليه'],
+  ['der','Finger,-','اصبع'],
+  ['der','Frisör,e','حلاق'],
+  ['der','Fuß,..e','قدم'],
+  ['der','Gruß,..e','تحية'],
+  ['der','Hals,..e','زور / حلق'],
+  ['der','Hund,e','كلب'],
+  ['der','Kopf,..e','رأس'],
+  ['der','Kurs,e','كورس'],
+  ['der','Körper,-','جسم'],
+  ['der','Mann,..er','رجل'],
+  ['der','Mensch,en','انسان'],
+  ['der','Mund,..er','فم'],
+  ['der','Ort,e','مكان'],
+  ['der','Preis,e','سعر'],
+  ['der','Patient,e','مريض'],
+  ['der','Rat','نصيحة'],
+  ['der','Rücken,-','ظهر'],
+  ['der','Ratschlag,..e','نصيحة'],
+  ['der','Schmerz,en','ألم'],
+  ['der','Sport,e','رياضة'],
+  ['der','Tee,s','شاي'],
+  ['der','Termin,e','موعد'],
+  ['der','Tierarzt,..e','طبيب بيطري'],
+  ['der','Urlaub,e','اجازة'],
+  ['der','Zahn,..e','سنة'],
+  ['das','Alter','العمر'],
+  ['das','Angebot,e','عرض'],
+  ['das','Auge,n','عين'],
+  ['das','Befinden,-','الحال'],
+  ['das','Bein,e','ساق'],
+  ['das','Bett,en','سرير'],
+  ['das','Problem,e','مشكلة'],
+  ['das','Datum,en','تاريخ'],
+  ['das','Fieber','حمى'],
+  ['das','Gespräch,e','محادثة'],
+  ['das','Haar,e','شعر'],
+  ['das','Haus,..er','منزل'],
+  ['das','Hotel,s','فندق'],
+  ['das','Kind,er','طفل'],
+  ['das','Lachen','الضحك'],
+  ['das','Krankenhaus,..er','مستشفى'],
+  ['das','Ohr,en','أذن'],
+  ['das','Reiten','ركوب الخيل'],
+  ['das','Rezept,e','روشتة'],
+  ['das','Sportstudio,s','جيم'],
+  ['das','Medikament,e','دواء'],
+  ['die','Anfrage,n','استفسار'],
+  ['die','Anmeldung,en','تسجيل'],
+  ['die','Anrede,n','بداية الخطاب'],
+  ['die','Anzeige,n','إعلان'],
+  ['die','Apotheke,n','صيدلية'],
+  ['die','Auskunft,..e','استعلام'],
+  ['die','Medizin,en','الطب / الدواء'],
+  ['die','Nase,n','انف'],
+  ['die','Praxis','عيادة'],
+  ['die','Rolle,n','دور'],
+  ['die','Sauna,en','ساونا'],
+  ['die','Schlafstörung,en','أرق']
+];
+const collator = new Intl.Collator('de', { sensitivity: 'base' });
+const base = (de) => de.split(',')[0];
+const WORDS = RAW.map(([art, de, ar]) => ({ id: art + '-' + de, art, de, ar }))
+  .sort((a, b) => collator.compare(base(a.de), base(b.de)));
+const ARTS = ['der', 'das', 'die'];
+const MODES = ['choices', 'type', 'article'];
+const MODE_LABEL = { choices: 'اختيارات', type: 'كتابة', article: 'أداة التعريف' };
+const answerText = (w, dir) => (dir === 'de' ? w.ar : w.art + ' ' + w.de);
+const byId = new Map(WORDS.map((w) => [w.id, w]));
+
+/* ===== 2. search and typing normalisation ===== */
+function normArabic(input) {
+  return input
+    .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g, '')
+    .replace(/\u0640/g, '')
+    .replace(/[أإآٱ]/g, 'ا')
+    .replace(/[ىي]/g, 'ي')
+    .replace(/ة/g, 'ه')
+    .replace(/ؤ/g, 'و')
+    .replace(/ئ/g, 'ي')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+}
+function normGerman(input) {
+  return input
+    .toLowerCase()
+    .replace(/ß/g, 'ss')
+    .replace(/ä/g, 'a')
+    .replace(/ö/g, 'o')
+    .replace(/ü/g, 'u')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+const keyOf = (input) => normGerman(normArabic(input));
+function normTyping(input) {
+  return normArabic(input)
+    .replace(/[.,;:!?()"'\-–—]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+function umlautMarks(word) {
+  const found = word.match(/[äöüßÄÖÜ]/g) || [];
+  return found.filter((mark, i) => found.indexOf(mark) === i);
+}
+function distance(a, b) {
+  const m = a.length, n = b.length;
+  if (!m) return n;
+  if (!n) return m;
+  let prev = [];
+  for (let j = 0; j <= n; j += 1) prev.push(j);
+  for (let i = 1; i <= m; i += 1) {
+    const row = [i];
+    for (let j = 1; j <= n; j += 1) {
+      row.push(Math.min(prev[j] + 1, row[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)));
+    }
+    prev = row;
+  }
+  return prev[n];
+}
+function checkTyped(word, raw) {
+  const target = base(word.de);
+  const marks = umlautMarks(target);
+  const cleaned = normTyping(raw).replace(/^(der|das|die)\s+/, '');
+  const plain = (s) => s.replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/ß/g, 'ss');
+  const exact = normTyping(target);
+  const forms = [];
+  [exact, plain(exact), exact.replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue')].forEach((form) => {
+    if (forms.indexOf(form) < 0) forms.push(form);
+  });
+  if (!cleaned) return { status: 'wrong', shown: target, marks, input: cleaned };
+  if (forms.indexOf(cleaned) >= 0) return { status: 'right', shown: target, marks, input: cleaned };
+  let best = 99, shortest = 99;
+  forms.forEach((form) => {
+    best = Math.min(best, distance(cleaned, form));
+    shortest = Math.min(shortest, form.length);
+  });
+  if (best <= 1 && shortest >= 4) return { status: 'near', shown: target, marks, input: cleaned };
+  return { status: 'wrong', shown: target, marks, input: cleaned };
+}
+
+/* ===== 3. a round of questions ===== */
+function shuffle(items) {
+  const out = items.slice();
+  for (let i = out.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const swap = out[i];
+    out[i] = out[j];
+    out[j] = swap;
+  }
+  return out;
+}
+function buildOptions(word, dir) {
+  const correct = keyOf(answerText(word, dir));
+  const usedArabic = new Set([keyOf(word.ar)]);
+  const usedAnswer = new Set([correct]);
+  const chosen = [];
+  for (const candidate of shuffle(WORDS.filter((item) => item.id !== word.id))) {
+    if (chosen.length === 3) break;
+    const arabic = keyOf(candidate.ar);
+    const answer = keyOf(answerText(candidate, dir));
+    if (usedArabic.has(arabic) || usedAnswer.has(answer)) continue;
+    usedArabic.add(arabic);
+    usedAnswer.add(answer);
+    chosen.push(candidate);
+  }
+  return shuffle([word].concat(chosen));
+}
+function buildRound(pool, size, modeChoice, dirMode) {
+  const picked = shuffle(pool).slice(0, Math.max(1, Math.min(size, pool.length)));
+  return picked.map((word) => {
+    const mode = modeChoice === 'mix' ? MODES[Math.floor(Math.random() * MODES.length)] : modeChoice;
+    const dir = dirMode === 'mix' ? (Math.random() < 0.5 ? 'de' : 'ar') : dirMode;
+    return { word, mode, dir, options: buildOptions(word, dir) };
+  });
+}
+
+/* ===== 4. speech through the device engine ===== */
+let VOICES = [];
+function synth() {
+  const s = window.speechSynthesis;
+  return s && typeof s.speak === 'function' ? s : null;
+}
+function pickVoice(lang) {
+  const hints = lang === 'ar'
+    ? ['maged', 'majed', 'google', 'arabic', 'العربية', 'egypt']
+    : ['google', 'anna', 'markus', 'helena', 'katja', 'petra', 'deutsch', 'german'];
+  let best = null, bestScore = -1;
+  for (const v of VOICES) {
+    const code = (v.lang || '').toLowerCase().replace('_', '-');
+    let score = 0;
+    if (lang === 'ar') {
+      if (code === 'ar-eg') score = 100;
+      else if (code.indexOf('ar') === 0) score = 70;
+      else continue;
+    } else {
+      if (code === 'de-de') score = 100;
+      else if (code.indexOf('de') === 0) score = 70;
+      else continue;
+    }
+    const name = (v.name || '').toLowerCase();
+    if (hints.some((h) => name.indexOf(h) >= 0)) score += 20;
+    if (v.localService === false) score += 5;
+    if (score > bestScore) { best = v; bestScore = score; }
+  }
+  return best;
+}
+function speak(text, lang, onDone) {
+  const s = synth();
+  if (!s) { if (onDone) onDone(); return; }
+  try {
+    s.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    const v = pickVoice(lang);
+    if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = lang === 'de' ? 'de-DE' : 'ar-EG'; }
+    u.rate = lang === 'de' ? 0.82 : 0.9;
+    u.pitch = 1;
+    if (onDone) { u.onend = onDone; u.onerror = onDone; }
+    s.speak(u);
+  } catch (e) { if (onDone) onDone(); }
+}
+function speakWord(w, lang, onDone) {
+  if (lang === 'de') speak(w.art + ' ' + base(w.de), 'de', onDone);
+  else speak(w.ar.replace(/\s*\/\s*/g, ' أو '), 'ar', onDone);
+}
+const voiceInfo = { supported: true, known: false, hasDe: false, hasAr: false };
+function loadVoices() {
+  const s = synth();
+  if (!s) { voiceInfo.supported = false; renderVoiceNotice(); return; }
+  let list = [];
+  try { list = s.getVoices() || []; } catch (e) { list = []; }
+  if (list.length) {
+    VOICES = list;
+    voiceInfo.known = true;
+    voiceInfo.hasDe = list.some((v) => /^de/i.test(v.lang || ''));
+    voiceInfo.hasAr = list.some((v) => /^ar/i.test(v.lang || ''));
+    renderVoiceNotice();
+  }
+}
+
+/* ===== 5. state and small pieces ===== */
+const STORE_KEY = 'vw-wrong.v1';
+function loadWrong() {
+  try {
+    const raw = localStorage.getItem(STORE_KEY);
+    const v = raw ? JSON.parse(raw) : [];
+    return Array.isArray(v) ? v.filter((id) => byId.has(id)) : [];
+  } catch (e) { return []; }
+}
+function saveWrong(ids) {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(ids)); return { ready: true, message: '' }; }
+  catch (e) { return { ready: false, message: 'المتصفح مش مسامحني أحفظ الأخطاء على الجهاز ده، فهتختفي لما تقفل الصفحة.' }; }
+}
+const state = {
+  tab: 'words',
+  words: { query: '', group: 'all', dir: 'de' },
+  quiz: {
+    phase: 'setup', range: 'all', modeChoice: 'choices', dirMode: 'mix', count: '10',
+    questions: [], index: 0, pickedId: null, answers: [], typed: '', typedResult: null
+  },
+  wrongIds: loadWrong(),
+  savedWrong: { ready: true, message: '' }
+};
+const view = document.getElementById('view');
+const voiceBox = document.getElementById('voice');
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const speakerSvg = (on) => '<svg class="spk' + (on ? ' is-on' : '') + '" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
+  + '<path d="M4 9.4h3.1L11.9 5.4v13.2L7.1 14.6H4z" fill="currentColor"/>'
+  + '<path d="M14.9 8.6a4.8 4.8 0 0 1 0 6.8M17.6 6.1a8.3 8.3 0 0 1 0 11.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>';
+let playing = '';
+
+function renderVoiceNotice() {
+  if (!voiceInfo.supported) {
+    voiceBox.innerHTML = '<div class="note"><b>النطق مش شغال في المتصفح ده</b>المتصفح اللي فاتح الصفحة دي مابيدعمش النطق. افتحها على موبايل أو متصفح تاني، والكلمات هتتسمع عادي.</div>';
+    return;
+  }
+  if (!voiceInfo.known || (voiceInfo.hasDe && voiceInfo.hasAr)) { voiceBox.innerHTML = ''; return; }
+  const missing = [!voiceInfo.hasDe ? 'الألماني' : '', !voiceInfo.hasAr ? 'العربي' : ''].filter(Boolean).join(' و ');
+  voiceBox.innerHTML = '<div class="note"><b>مفيش صوت ' + missing + ' على الجهاز ده</b>'
+    + 'الجهاز مالقاش صوت ' + missing + '. نزّل الصوت من إعدادات الجهاز (أندرويد: الإعدادات ثم اللغة والإدخال ثم تحويل النص لكلام. آيفون: الإعدادات ثم إمكانية الوصول ثم المحتوى المنطوق ثم الأصوات)، وبعدها افتح الصفحة تاني. الكلمات مكتوبة ومقروءة عادي، بس هتتسمع في اللغة اللي ليها صوت.</div>';
+}
+
+function playWord(w, lang) {
+  const token = w.id + ':' + lang;
+  playing = token;
+  markPlaying();
+  speakWord(w, lang, () => { if (playing === token) { playing = ''; markPlaying(); } });
+  window.setTimeout(() => { if (playing === token) { playing = ''; markPlaying(); } }, 4000);
+}
+function markPlaying() {
+  document.querySelectorAll('[data-play]').forEach((btn) => {
+    const svg = btn.querySelector('.spk');
+    if (!svg) return;
+    svg.classList.toggle('is-on', btn.getAttribute('data-play') === playing);
+  });
+}
+
+/* ===== 6. tab one: the words ===== */
+function chipRow(name, label, options, current) {
+  return '<div class="choice" data-choice="' + name + '"><span class="choice-label">' + label + '</span>'
+    + options.map((o) => '<button type="button" class="chip' + (o.value === current ? ' is-on' : '') + '"'
+      + (o.unavailable ? ' disabled' : '') + ' data-value="' + o.value + '">' + o.label + '</button>').join('')
+    + '</div>';
+}
+function wordsView() {
+  view.innerHTML = '<section class="group">'
+    + '<h2 class="group-head">الكلمات</h2>'
+    + '<p class="lead">اسمع الكلمة بالطريقة اللي تحبها</p>'
+    + '<p class="para">دوس على الكلمة الألمانية تسمعها، ودوس على المعنى العربي تسمعه بالعربي.</p>'
+    + '<label class="field"><span class="field-label">دوّر بكلمة: بالألماني أو بالعربي</span>'
+    + '<input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="مثال: Arzt أو طبيب" value="' + esc(state.words.query) + '"></label>'
+    + '<div id="group-chips">' + chipRow('group', 'المجموعة', [
+        { value: 'all', label: 'الكل' }, { value: 'der', label: 'der' }, { value: 'das', label: 'das' }, { value: 'die', label: 'die' }
+      ], state.words.group) + '</div>'
+    + '<div id="dir-chips">' + chipRow('dir', 'الأول في السطر', [
+        { value: 'de', label: 'ألماني' }, { value: 'ar', label: 'عربي' }
+      ], state.words.dir) + '</div>'
+    + '<p class="count" id="count" role="status"></p>'
+    + '<div id="results"></div>'
+    + '</section>';
+  const input = document.getElementById('q');
+  input.addEventListener('input', () => { state.words.query = input.value; renderResults(); });
+  view.querySelectorAll('[data-choice]').forEach((row) => {
+    row.addEventListener('click', (event) => {
+      const btn = event.target.closest('.chip');
+      if (!btn || btn.disabled) return;
+      state.words[row.getAttribute('data-choice')] = btn.getAttribute('data-value');
+      row.querySelectorAll('.chip').forEach((c) => c.classList.toggle('is-on', c === btn));
+      renderResults();
+    });
+  });
+  renderResults();
+}
+function filteredWords() {
+  const q = state.words.query.trim();
+  const qDe = normGerman(q);
+  const qAr = normArabic(q);
+  return WORDS.filter((w) => {
+    if (state.words.group !== 'all' && w.art !== state.words.group) return false;
+    if (!q) return true;
+    return normGerman(w.de).indexOf(qDe) >= 0
+      || normGerman(base(w.de)).indexOf(qDe) >= 0
+      || normArabic(w.ar).indexOf(qAr) >= 0;
+  });
+}
+function rowHtml(w, dir) {
+  const deCell = '<button type="button" class="cell' + (dir === 'de' ? ' is-primary' : '') + '" data-play="' + w.id + ':de"'
+    + ' aria-label="اسمع الكلمة الألمانية ' + esc(w.art + ' ' + base(w.de)) + '">'
+    + speakerSvg(playing === w.id + ':de') + '<bdi class="de" dir="ltr">' + esc(w.de) + '</bdi></button>';
+  const arCell = '<button type="button" class="cell cell-ar' + (dir === 'ar' ? ' is-primary' : '') + '" data-play="' + w.id + ':ar"'
+    + ' aria-label="اسمع معنى ' + esc(w.ar) + '">'
+    + '<bdi class="ar">' + esc(w.ar) + '</bdi>' + speakerSvg(playing === w.id + ':ar') + '</button>';
+  return '<li class="row is-' + w.art + '">' + (dir === 'ar' ? arCell + deCell : deCell + arCell) + '</li>';
+}
+function renderResults() {
+  const list = filteredWords();
+  const count = document.getElementById('count');
+  const results = document.getElementById('results');
+  if (!count || !results) return;
+  count.innerHTML = list.length === WORDS.length
+    ? '<bdi>' + WORDS.length + '</bdi> كلمة'
+    : '<bdi>' + list.length + '</bdi> نتيجة من <bdi>' + WORDS.length + '</bdi>';
+  if (!list.length) {
+    results.innerHTML = '<p class="empty">مفيش كلمة بالاسم ده. جرّب تكتب أول حروفها، بالألماني أو بالعربي.</p>';
+    return;
+  }
+  results.innerHTML = ARTS.map((art) => {
+    const items = list.filter((w) => w.art === art);
+    if (!items.length) return '';
+    return '<section class="sec is-' + art + '">'
+      + '<h3 class="sec-head"><bdi class="sec-name" dir="ltr">' + art + '</bdi>'
+      + '<span class="sec-count"><bdi>' + items.length + '</bdi> كلمة</span></h3>'
+      + '<ul class="list">' + items.map((w) => rowHtml(w, state.words.dir)).join('') + '</ul></section>';
+  }).join('');
+}
+
+/* ===== 7. tab two: the test ===== */
+function poolFor(which) {
+  if (which === 'all') return WORDS;
+  if (which === 'wrong') return WORDS.filter((w) => state.wrongIds.indexOf(w.id) >= 0);
+  return WORDS.filter((w) => w.art === which);
+}
+function startRound(which, whichCount, whichMode, whichDir, poolOverride) {
+  const pool = poolOverride || poolFor(which);
+  if (!pool.length) return;
+  const size = whichCount === 'all' ? pool.length : Number(whichCount);
+  const quiz = state.quiz;
+  quiz.questions = buildRound(pool, size, whichMode, whichDir);
+  quiz.index = 0;
+  quiz.pickedId = null;
+  quiz.typed = '';
+  quiz.typedResult = null;
+  quiz.answers = [];
+  quiz.phase = 'play';
+  renderQuiz();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+function currentQuestion() {
+  const quiz = state.quiz;
+  return quiz.phase === 'play' ? quiz.questions[quiz.index] : undefined;
+}
+function record(ok) {
+  const q = currentQuestion();
+  if (!q) return;
+  state.quiz.answers.push({ id: q.word.id, ok, mode: q.mode });
+}
+function quizView() {
+  const quiz = state.quiz;
+  if (quiz.phase === 'play' && currentQuestion()) return renderPlay();
+  if (quiz.phase === 'done') return renderDone();
+  return renderSetup();
+}
+function renderSetup() {
+  const quiz = state.quiz;
+  view.innerHTML = '<section class="group">'
+    + '<h2 class="group-head">اختبر نفسك</h2>'
+    + '<p class="lead">الاختبار</p>'
+    + '<p class="para">تلات طرق للإجابة: تختار من أربع اختيارات، أو تكتب الكلمة بالألماني والتصحيح أوتوماتيك، أو تشوف الكلمة وتختار أداة التعريف. تقدر تغيّر الطريقة وأنت في نص الاختبار.</p>'
+    + chipRow('range', 'المجموعة', [
+        { value: 'all', label: 'الكل' }, { value: 'der', label: 'der' }, { value: 'das', label: 'das' },
+        { value: 'die', label: 'die' }, { value: 'wrong', label: 'الأخطاء', unavailable: state.wrongIds.length === 0 }
+      ], quiz.range)
+    + chipRow('modeChoice', 'طريقة الإجابة', [
+        { value: 'choices', label: 'اختيارات' }, { value: 'type', label: 'كتابة' },
+        { value: 'article', label: 'أداة التعريف' }, { value: 'mix', label: 'كل الطرق' }
+      ], quiz.modeChoice)
+    + (quiz.modeChoice === 'choices' || quiz.modeChoice === 'mix'
+      ? chipRow('dirMode', 'اتجاه الاختيارات', [
+          { value: 'de', label: 'يسمّع ألماني' }, { value: 'ar', label: 'يعرض عربي' }, { value: 'mix', label: 'الاتنين' }
+        ], quiz.dirMode)
+      : '')
+    + chipRow('count', 'عدد الأسئلة', [
+        { value: '10', label: '10' }, { value: '20', label: '20' }, { value: 'all', label: 'كلهم' }
+      ], quiz.count)
+    + '<button type="button" class="btn btn-primary" data-act="start">ابدأ الاختبار</button>'
+    + (state.wrongIds.length ? '<p class="caption">عندك <bdi>' + state.wrongIds.length + '</bdi> كلمة غلطت فيها آخر مرة. هتلاقيها في «الأخطاء».</p>' : '')
+    + (state.savedWrong.ready && state.savedWrong.message ? '<p class="caption">' + state.savedWrong.message + '</p>' : '')
+    + '</section>';
+  view.querySelectorAll('[data-choice]').forEach((row) => {
+    row.addEventListener('click', (event) => {
+      const btn = event.target.closest('.chip');
+      if (!btn || btn.disabled) return;
+      const name = row.getAttribute('data-choice');
+      quiz[name] = btn.getAttribute('data-value');
+      renderSetup();
+    });
+  });
+  const startBtn = view.querySelector('[data-act="start"]');
+  startBtn.addEventListener('click', () => startRound(quiz.range, quiz.count, quiz.modeChoice, quiz.dirMode));
+}
+function renderPlay() {
+  const quiz = state.quiz;
+  const q = currentQuestion();
+  const word = q.word;
+  const answered = quiz.pickedId !== null;
+  const right = answered && quiz.pickedId === word.id;
+  const score = quiz.answers.filter((a) => a.ok).length;
+  const pct = ((quiz.index + 1) / quiz.questions.length) * 100;
+  let feedback = 'اختار إجابة.';
+  if (q.mode === 'type') {
+    const r = quiz.typedResult;
+    if (r) {
+      if (r.status === 'right') {
+        feedback = r.marks.length && r.input !== normTyping(r.shown)
+          ? 'صح ✓ بس خد بالك: بتتكتب <bdi dir="ltr">' + esc(r.shown) + '</bdi> وفيها <bdi dir="ltr">' + esc(r.marks.join(' / ')) + '</bdi>'
+          : 'صح ✓';
+      } else if (r.status === 'near') {
+        feedback = 'قريبة. الصح <bdi dir="ltr">' + esc(r.shown) + '</bdi>';
+      } else {
+        feedback = 'غلط. الصح <bdi dir="ltr">' + esc(r.shown) + '</bdi>';
+      }
+    }
+  } else if (q.mode === 'article') {
+    if (answered) feedback = right ? 'صح ✓' : 'غلط. الصح <bdi dir="ltr">' + esc(word.art) + '</bdi>';
+  } else if (answered) {
+    feedback = right ? 'صح ✓' : 'غلط. الإجابة الصح: <bdi dir="ltr">' + esc(answerText(word, q.dir)) + '</bdi>';
+  }
+
+  let prompt = '';
+  if (q.mode === 'choices' && q.dir === 'de') {
+    prompt = '<div class="prompt"><button type="button" class="bigspk" data-play="' + word.id + ':de" aria-label="اسمع الكلمة تاني">'
+      + speakerSvg(false) + '</button><span class="hint">دوس على السماعة تسمع الكلمة تاني</span></div>';
+  } else if (q.mode === 'choices' && q.dir === 'ar') {
+    prompt = '<div class="prompt"><span class="hint">إيه الكلمة الألمانية اللي معناها:</span>'
+      + '<bdi class="prompt-ar">' + esc(word.ar) + '</bdi>'
+      + '<button type="button" class="ghost" data-play="' + word.id + ':ar">اسمع المعنى</button></div>';
+  } else if (q.mode === 'article') {
+    prompt = '<div class="prompt"><bdi class="prompt-de" dir="ltr">' + esc(base(word.de)) + '</bdi>'
+      + '<button type="button" class="ghost" data-play="' + word.id + ':de">' + speakerSvg(false) + ' اسمع الكلمة</button>'
+      + '<span class="hint">إيه أداة التعريف الصح؟</span></div>';
+  } else if (q.mode === 'type') {
+    prompt = '<div class="prompt"><span class="hint">اكتب الكلمة الألمانية اللي معناها:</span>'
+      + '<bdi class="prompt-ar">' + esc(word.ar) + '</bdi></div>';
+  }
+
+  let area = '';
+  if (q.mode === 'choices') {
+    area = '<ul class="opts">' + q.options.map((option) => {
+      const isCorrect = option.id === word.id;
+      const isPicked = option.id === quiz.pickedId;
+      let cls = 'opt';
+      if (answered && isCorrect) cls += ' is-ok';
+      else if (answered && isPicked) cls += ' is-bad';
+      const label = q.dir === 'de'
+        ? '<bdi class="opt-ar">' + esc(option.ar) + '</bdi>'
+        : '<bdi class="opt-de" dir="ltr">' + esc(option.art + ' ' + option.de) + '</bdi>';
+      return '<li><button type="button" class="' + cls + '" data-opt="' + option.id + '">' + label + '</button></li>';
+    }).join('') + '</ul>';
+  } else if (q.mode === 'article') {
+    area = '<div class="articles">' + ARTS.map((art) => {
+      const isCorrect = art === word.art;
+      const isPicked = art === quiz.pickedId;
+      let cls = 'article is-' + art;
+      if (answered && isCorrect) cls += ' is-ok';
+      else if (answered && isPicked) cls += ' is-bad';
+      return '<button type="button" class="' + cls + '" data-art="' + art + '" aria-label="أداة التعريف ' + art + '"><bdi dir="ltr">' + art + '</bdi></button>';
+    }).join('') + '</div>';
+  } else {
+    area = '<div class="typing"><input class="input" id="typed" dir="ltr" lang="de" type="text" value="' + esc(quiz.typed) + '"'
+      + ' placeholder="der / das / die + الكلمة" aria-label="اكتب الكلمة بالألماني" autocomplete="off" autocorrect="off"'
+      + ' autocapitalize="off" spellcheck="false">'
+      + (answered ? '' : '<button type="button" class="btn btn-primary" data-act="submit">صحّح</button>')
+      + '</div>';
+  }
+
+  view.innerHTML = '<section class="group">'
+    + '<h2 class="group-head">سؤال</h2><p class="lead">اختبر نفسك</p>'
+    + '<div class="bar"><span>سؤال <bdi>' + (quiz.index + 1) + '</bdi> من <bdi>' + quiz.questions.length + '</bdi></span>'
+    + '<span><bdi>' + score + '</bdi> صح</span></div>'
+    + '<div class="progress" aria-hidden="true"><i style="width:' + pct + '%"></i></div>'
+    + '<div class="modes" role="group" aria-label="طريقة الإجابة">' + MODES.map((mode) =>
+        '<button type="button" class="mode' + (q.mode === mode ? ' is-on' : '') + '" data-mode="' + mode + '" aria-pressed="' + (q.mode === mode) + '">' + MODE_LABEL[mode] + '</button>').join('')
+    + '</div>'
+    + prompt + area
+    + '<p class="feedback' + (answered ? (right ? ' is-ok' : ' is-bad') : '') + '" role="status">' + feedback + '</p>'
+    + (answered ? '<button type="button" class="btn btn-primary" data-act="next">'
+        + (quiz.index + 1 < quiz.questions.length ? 'السؤال اللي بعده' : 'شوف النتيجة') + '</button>' : '')
+    + '</section>';
+
+  view.querySelectorAll('[data-mode]').forEach((btn) => {
+    btn.addEventListener('click', () => switchMode(btn.getAttribute('data-mode')));
+  });
+  view.querySelectorAll('[data-opt]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      if (quiz.pickedId !== null) return;
+      const id = btn.getAttribute('data-opt');
+      quiz.pickedId = id;
+      record(id === word.id);
+      renderPlay();
+    });
+  });
+  view.querySelectorAll('[data-art]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      if (quiz.pickedId !== null) return;
+      const art = btn.getAttribute('data-art');
+      quiz.pickedId = art;
+      record(art === word.art);
+      renderPlay();
+    });
+  });
+  const typedInput = view.querySelector('#typed');
+  if (typedInput) {
+    typedInput.addEventListener('input', () => { quiz.typed = typedInput.value; });
+    typedInput.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter') { event.preventDefault(); submitTyped(); }
+    });
+    typedInput.focus();
+  }
+  const submitBtn = view.querySelector('[data-act="submit"]');
+  if (submitBtn) submitBtn.addEventListener('click', submitTyped);
+  const nextBtn = view.querySelector('[data-act="next"]');
+  if (nextBtn) nextBtn.addEventListener('click', nextQuestion);
+}
+function submitTyped() {
+  const quiz = state.quiz;
+  const q = currentQuestion();
+  if (!q || quiz.pickedId !== null) return;
+  const result = checkTyped(q.word, quiz.typed);
+  quiz.typedResult = result;
+  quiz.pickedId = result.status === 'wrong' ? '__wrong__' : q.word.id;
+  record(result.status !== 'wrong');
+  renderPlay();
+}
+function switchMode(mode) {
+  const quiz = state.quiz;
+  const q = currentQuestion();
+  if (!q || q.mode === mode) return;
+  quiz.answers = quiz.answers.filter((a) => a.id !== q.word.id);
+  q.mode = mode;
+  if (mode === 'choices') q.options = buildOptions(q.word, q.dir);
+  quiz.pickedId = null;
+  quiz.typed = '';
+  quiz.typedResult = null;
+  renderPlay();
+  if (mode === 'choices' && q.dir === 'de') speakWord(q.word, 'de');
+}
+function nextQuestion() {
+  const quiz = state.quiz;
+  if (!currentQuestion()) return;
+  if (quiz.index + 1 < quiz.questions.length) {
+    quiz.index += 1;
+    quiz.pickedId = null;
+    quiz.typed = '';
+    quiz.typedResult = null;
+    renderPlay();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    const q = currentQuestion();
+    if (q && q.mode === 'choices' && q.dir === 'de') speakWord(q.word, 'de');
+    return;
+  }
+  const missed = quiz.answers.filter((a) => !a.ok).map((a) => a.id);
+  state.savedWrong = saveWrong(missed);
+  if (state.savedWrong.ready) state.wrongIds = missed;
+  quiz.phase = 'done';
+  renderDone();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+function renderDone() {
+  const quiz = state.quiz;
+  const score = quiz.answers.filter((a) => a.ok).length;
+  const total = quiz.answers.length;
+  const percent = total ? Math.round((score / total) * 100) : 0;
+  const missed = quiz.questions
+    .filter((q) => quiz.answers.some((a) => a.id === q.word.id && !a.ok))
+    .map((q) => q.word)
+    .filter((word, i, all) => all.findIndex((x) => x.id === word.id) === i);
+  const byMode = MODES.map((mode) => ({
+    mode,
+    done: quiz.answers.filter((a) => a.mode === mode).length,
+    right: quiz.answers.filter((a) => a.mode === mode && a.ok).length
+  })).filter((row) => row.done > 0);
+
+  view.innerHTML = '<section class="group">'
+    + '<h2 class="group-head">خلصت الاختبار</h2><p class="lead">النتيجة</p>'
+    + '<p class="score"><bdi>' + score + '</bdi> من <bdi>' + total + '</bdi></p>'
+    + '<p class="percent"><bdi>' + percent + '</bdi>٪</p>'
+    + '<ul class="breakdown">' + byMode.map((row) =>
+        '<li><span>' + MODE_LABEL[row.mode] + '</span><span><bdi>' + row.right + '</bdi> من <bdi>' + row.done + '</bdi></span></li>').join('')
+    + '</ul>'
+    + (missed.length
+      ? '<h4 class="sub">الكلمات اللي غلطت فيها (<bdi>' + missed.length + '</bdi>)</h4>'
+        + '<ul class="list">' + missed.map((word) =>
+            '<li class="row is-' + word.art + '">'
+            + '<button type="button" class="cell is-primary" data-play="' + word.id + ':de" aria-label="اسمع ' + esc(word.art + ' ' + base(word.de)) + '">'
+            + speakerSvg(false) + '<bdi class="de" dir="ltr">' + esc(word.art + ' ' + word.de) + '</bdi></button>'
+            + '<button type="button" class="cell cell-ar" data-play="' + word.id + ':ar" aria-label="اسمع معنى ' + esc(word.ar) + '">'
+            + '<bdi class="ar">' + esc(word.ar) + '</bdi>' + speakerSvg(false) + '</button></li>').join('')
+        + '</ul>'
+        + '<button type="button" class="btn btn-primary" data-act="retry">اختبرني في الأخطاء دي</button>'
+      : '<p class="para">كلهم صح. جرّب مجموعة تانية أو عدد أسئلة أكبر.</p>')
+    + '<button type="button" class="btn btn-secondary" data-act="again">جولة جديدة</button>'
+    + '</section>';
+
+  const retry = view.querySelector('[data-act="retry"]');
+  if (retry) retry.addEventListener('click', () => {
+    quiz.range = 'wrong';
+    startRound('wrong', quiz.count, quiz.modeChoice, quiz.dirMode, missed);
+  });
+  view.querySelector('[data-act="again"]').addEventListener('click', () => {
+    quiz.phase = 'setup';
+    renderSetup();
+  });
+}
+
+/* ===== 8. boot and routing ===== */
+document.addEventListener('click', (event) => {
+  const btn = event.target.closest('[data-play]');
+  if (!btn) return;
+  const parts = btn.getAttribute('data-play').split(':');
+  const word = byId.get(parts[0]);
+  if (word) playWord(word, parts[1]);
+});
+function route() {
+  const hash = location.hash.replace(/^#/, '');
+  state.tab = hash.indexOf('/quiz') === 0 ? 'quiz' : 'words';
+  document.querySelectorAll('.tab').forEach((a) => {
+    if (a.getAttribute('data-tab') === state.tab) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
+  });
+  if (state.tab === 'words') wordsView();
+  else quizView();
+}
+window.addEventListener('hashchange', route);
+loadVoices();
+const s = synth();
+if (s) {
+  try { s.addEventListener('voiceschanged', loadVoices); } catch (e) { /* older engines */ }
+  [250, 800, 1600, 3000].forEach((ms) => window.setTimeout(loadVoices, ms));
+}
+route();
+</script>
+</body>
+</html>
